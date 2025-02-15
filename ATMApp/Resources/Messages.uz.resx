@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- Asosiy buyruqlar -->
+  <data name="WelcomeMessage" xml:space="preserve">
+    <value>Najot Ta'lim Bankiga xush kelibsiz</value>
+  </data>
+  <data name="MainMenuRegister" xml:space="preserve">
+    <value>Ro'yxatdan o'tish</value>
+  </data>
+  <data name="MainMenuLogin" xml:space="preserve">
+    <value>Tizimga kirish</value>
+  </data>
+  <data name="MainMenuBankInfo" xml:space="preserve">
+    <value>Bank ma'lumotlari</value>
+  </data>
+  <data name="MainMenuChangeLanguage" xml:space="preserve">
+    <value>Tilni almashtirish</value>
+  </data>
+  <data name="MainMenuClearScreen" xml:space="preserve">
+    <value>Ekranni tozalash</value>
+  </data>
+  <data name="MainMenuExit" xml:space="preserve">
+    <value>Chiqish</value>
+  </data>
+  <data name="InvalidChoice" xml:space="preserve">
+    <value>Noto'g'ri tanlov. Iltimos, to'g'ri variantni kiriting</value>
+  </data>
+  <data name="PressAnyKey" xml:space="preserve">
+    <value>Istalgan tugmani bosing</value>
+  </data>
+  <!-- Qo'shimcha xabarlar -->
+  <data name="languageChanged" xml:space="preserve">
+    <value>Til muvaffaqiyatli o'zgartirildi</value>
+  </data>
+  <data name="SelectCategory" xml:space="preserve">
+    <value>Kategoriyani tanlang</value>
+  </data>
+  <data name="ReturnToCategories" xml:space="preserve">
+    <value>Kategoriyalarga qaytish</value>
+  </data>
+
+  <!-- Hisob boshqaruvi -->
+  <data name="RegisterProcess" xml:space="preserve">
+    <value>Ro'yxatdan o'tish jarayoni</value>
+  </data>
+  <data name="LoginProcess" xml:space="preserve">
+    <value>Kirish jarayoni</value>
+  </data>
+  <data name="EnterFullName" xml:space="preserve">
+    <value>To'liq ismingizni kiriting</value>
+  </data>
+  <data name="EnterPhoneNumber" xml:space="preserve">
+    <value>Telefon raqamingizni kiriting</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Parolingizni kiriting</value>
+  </data>
+  <data name="RegisterSuccess" xml:space="preserve">
+    <value>Ro'yxatdan o'tish muvaffaqiyatli</value>
+  </data>
+  <data name="LoginSuccess" xml:space="preserve">
+    <value>Kirish muvaffaqiyatli</value>
+  </data>
+  <data name="RegisterFailed" xml:space="preserve">
+    <value>Ro'yxatdan o'tish amalga oshmadi. Iltimos, kiritilgan ma'lumotlarni tekshiring</value>
+  </data>
+  <data name="LoginFailed" xml:space="preserve">
+    <value>Tizimga kirishda xatolik yuz berdi. Tafsilotlaringizni tekshiring</value>
+  </data>
+  <data name="FullNameChanged" xml:space="preserve">
+    <value>To'liq ism muvaffaqiyatli o'zgartirildi</value>
+  </data>
+  <data name="PhoneNumberChangedSuccess" xml:space="preserve">
+    <value>Telefon raqami muvaffaqiyatli almashtirildi</value>
+  </data>
+  <data name="PhoneNumberChangedFailed" xml:space="preserve">
+    <value>Eski telefon raqami mos kelmadi. Iltimos, raqamni tekshiring</value>
+  </data>
+  <data name="PasswordChangedSuccess" xml:space="preserve">
+    <value>Parol muvaffaqiyatli almashtirildi</value>
+  </data>
+  <data name="PasswordChangedFailed" xml:space="preserve">
+    <value>Eski parol mos kelmadi. Iltimos, parolni tekshiring</value>
+  </data>
+  <data name="TransactionHistory" xml:space="preserve">
+    <value>Tranzaktsiyalar tarixi</value>
+  </data>
+  <data name="TransactionsNotFound" xml:space="preserve">
+    <value>Tranzaksiya tarixi topilmadi</value>
+  </data>
+  <data name="AccountSettings" xml:space="preserve">
+    <value>Hisob sozlamalari</value>
+  </data>
+  <data name="CardSettings" xml:space="preserve">
+    <value>Karta sozlamalari</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Chiqish</value>
+  </data>
+  <data name="ShowProfile" xml:space="preserve">
+    <value>Profilni ko'rsatish</value>
+  </data>
+  <data name="ChangeFullName" xml:space="preserve">
+    <value>To'liq ismni o'zgartirish</value>
+  </data>
+  <data name="ChangePhoneNumber" xml:space="preserve">
+    <value>Telefon raqamini o'zgartirish</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Parolni o'zgartirish</value>
+  </data>
+  <data name="ShowTransactionHistory" xml:space="preserve">
+    <value>Tranzaktsiyalar tarixini ko'rsatish</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>Foydalanuvchi IDsi</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>To'liq ism</value>
+  </data>
+  <data name="PhoneNumber" xml:space="preserve">
+    <value>Telefon raqami</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Parol</value>
+  </data>
+  <data name="AccountCreated" xml:space="preserve">
+    <value>Hisob yaratildi</value>
+  </data>
+  <data name="LastLogin" xml:space="preserve">
+    <value>Oxirgi login</value>
+  </data>
+  <data name="CardsCount" xml:space="preserve">
+    <value>Kartalar soni</value>
+  </data>
+  <data name="EnterNewFullName" xml:space="preserve">
+    <value>Yangi to'liq ismni kiriting</value>
+  </data>
+  <data name="EnterOldPhoneNumber" xml:space="preserve">
+    <value>Eski telefon raqamini kiriting</value>
+  </data>
+  <data name="EnterNewPhoneNumber" xml:space="preserve">
+    <value>Yangi telefon raqamini kiriting</value>
+  </data>
+   <data name="EnterOldPassword" xml:space="preserve">
+    <value>Eski parolni kiriting</value>
+  </data>
+  <data name="EnterNewPassword" xml:space="preserve">
+    <value>Yangi parolni kiriting</value>
+  </data>
+
+  <!-- Bank menejer -->
+  <data name="YourCards" xml:space="preserve">
+    <value>Sizning kartalaringiz</value>
+  </data>
+  <data name="CardNumber" xml:space="preserve">
+    <value>Karta raqami</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>Bloklanganmi</value>
+  </data>
+  <data name="PinCode" xml:space="preserve">
+    <value>PIN kod</value>
+  </data>
+  <data name="Balance" xml:space="preserve">
+    <value>Balans</value>
+  </data>
+  <data name="TotalBalance" xml:space="preserve">
+    <value>Umumiy balans</value>
+  </data>
+  <data name="YouNotHaveCards" xml:space="preserve">
+    <value>Sizda hech qanday karta yo'q</value>
+  </data>
+  <data name="CardNotFound" xml:space="preserve">
+    <value>Karta topilmadi</value>
+  </data>
+  <data name="BankName" xml:space="preserve">
+    <value>Bank nomi</value>
+  </data>
+  <data name="BankAddress" xml:space="preserve">
+    <value>Bank manzili</value>
+  </data>
+  <data name="BankPhone" xml:space="preserve">
+    <value>Bank telefoni</value>
+  </data>
+
+  <!-- Karta menejeri -->
+  <data name="CardSettings" xml:space="preserve">
+    <value>Karta sozlamalari</value>
+  </data>
+  <data name="CreatCard" xml:space="preserve">
+    <value>Karta yaratish</value>
+  </data>
+  <data name="BlockCard" xml:space="preserve">
+    <value>Kartani bloklash</value>
+  </data>
+  <data name="UnblockCard">
+    <value>Kartani blokdan chiqarish</value>
+  </data>
+  <data name="ChangeCardPin" xml:space="preserve">
+    <value>Karta PIN kodini o'zgartirish</value>
+  </data>
+  <data name="ShowAllCards" xml:space="preserve">
+    <value>Barcha kartalarni ko'rsatish</value>
+  </data>
+  <data name="ShowBalance" xml:space="preserve">
+    <value>Balansni ko'rsatish</value>
+  </data>
+  <data name="ShowAllBalance" xml:space="preserve">
+    <value>Barcha balansni ko'rsatish</value>
+  </data>
+  <data name="Deposit" xml:space="preserve">
+    <value>Depozit</value>
+  </data>
+  <data name="Withdrawal" xml:space="preserve">
+    <value>Withdrawal</value>
+  </data>
+  <data name="EnteCardNumber" xml:space="preserve">
+    <value>Karta raqamini kiriting</value>
+  </data>
+  <data name="EnteCardPin" xml:space="preserve">
+    <value>Karta-PIN-kodni kiriting</value>
+  </data>
+  <data name="EnteCurrentCardPin" xml:space="preserve">
+    <value>Joriy karta PIN-kodini kiriting</value>
+  </data>
+  <data name="InvalidAmount" xml:space="preserve">
+    <value>Xato: Yaroqsiz miqdor</value>
+  </data>
+  <data name="EnterAmount" xml:space="preserve">
+    <value>Miqdorni kiriting</value>
+  </data>
+  <data name="CreatingCard" xml:space="preserve">
+    <value>Yangi karta yaratish</value>
+  </data>
+  <data name="EnterPinForNewCard" xml:space="preserve">
+    <value>Yangi karta uchun PIN-kodni kiriting yoki tasodifiy PIN-kod uchun bo'sh qoldiring</value>
+  </data>
+  <data name="CardCreatedSuccess" xml:space="preserve">
+    <value>Karta muvaffaqiyatli yaratildi</value>
+  </data>
+  <data name="CardPin" xml:space="preserve">
+    <value>Karta PIN-kodi</value>
+  </data>
+  <data name="CardWasNotFound" xml:space="preserve">
+    <value>Karta topilmadi</value>
+  </data>
+  <data name="CardBlockedSuccess" xml:space="preserve">
+    <value>Karta muvaffaqiyatli bloklandi</value>
+  </data>
+  <data name="CardBlockedFailed" xml:space="preserve">
+    <value>Kartani bloklash amalga oshmadi. Xato</value>
+  </data>
+  <data name="CardUnblockedSuccess" xml:space="preserve">
+    <value>Kartani blokdan chiqarish muvaffaqiyatli yakunlandi</value>
+  </data>
+  <data name="CardUnblockedFailed" xml:space="preserve">
+    <value>Kartani blokdan chiqarish amalga oshmadi. Xato</value>
+  </data>
+  <data name="EnterNewCardPin" xml:space="preserve">
+    <value>Yangi karta PIN kodini kiriting</value>
+  </data>
+  <data name="DepositSucces" xml:space="preserve">
+    <value>Depozit muvaffaqiyatli yakunlandi</value>
+  </data>
+  <data name="WithdrawSucces" xml:space="preserve">
+    <value>Withdraw muvaffaqiyatli yakunlandi</value>
+  </data>
+  <data name="WithdrawFailed" xml:space="preserve">
+    <value>Withdraw amalga oshmadi: Xato</value>
+  </data>
+  <data name="YourCarsIsBlocked" xml:space="preserve">
+    <value>Sizning kartangiz bloklangan</value>
+  </data>
+  <data name="InsufficientFunds" xml:space="preserve">
+    <value>Kartangizda mablag' yetarli emas</value>
+  </data>
+</root>

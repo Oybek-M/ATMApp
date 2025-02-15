@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- Основные команды -->
+  <data name="WelcomeMessage" xml:space="preserve">
+    <value>Добро пожаловать в банк Najot Ta'lim</value>
+  </data>
+  <data name="MainMenuRegister" xml:space="preserve">
+    <value>Регистрация</value>
+  </data>
+  <data name="MainMenuLogin" xml:space="preserve">
+    <value>Вход</value>
+  </data>
+  <data name="MainMenuBankInfo" xml:space="preserve">
+    <value>Информация о банке</value>
+  </data>
+  <data name="MainMenuChangeLanguage" xml:space="preserve">
+    <value>Переключить язык</value>
+  </data>
+  <data name="MainMenuClearScreen" xml:space="preserve">
+    <value>Очистить экран</value>
+  </data>
+  <data name="MainMenuExit" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="InvalidChoice" xml:space="preserve">
+    <value>Неверный выбор. Введите правильный вариант.</value>
+  </data>
+  <data name="PressAnyKey" xml:space="preserve">
+    <value>Нажмите любую клавишу</value>
+  </data>
+  <!-- Дополнительные сообщения -->
+  <data name="languageChanged" xml:space="preserve">
+    <value>Язык успешно изменен</value>
+  </data>
+  <data name="SelectCategory" xml:space="preserve">
+    <value>Выберите категорию</value>
+  </data>
+  <data name="ReturnToCategories" xml:space="preserve">
+    <value>Вернуться к категориям</value>
+  </data>
+
+  <!-- Аккоунт манажер -->
+  <data name="RegisterProcess" xml:space="preserve">
+    <value>Процесс регистрации</value>
+  </data>
+  <data name="LoginProcess" xml:space="preserve">
+    <value>Процесс входа</value>
+  </data>
+  <data name="EnterFullName" xml:space="preserve">
+    <value>Введите ваше полное имя</value>
+  </data>
+  <data name="EnterPhoneNumber" xml:space="preserve">
+    <value>Введите ваш номер телефона</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Введите ваш пароль</value>
+  </data>
+  <data name="RegisterSuccess" xml:space="preserve">
+    <value>Регистрация прошла успешно</value>
+  </data>
+  <data name="LoginSuccess" xml:space="preserve">
+    <value>Вход выполнен успешно</value>
+  </data>
+  <data name="RegisterFailed" xml:space="preserve">
+    <value>Регистрация не удалась. Проверьте введенные данные.</value>
+  </data>
+  <data name="LoginFailed" xml:space="preserve">
+    <value>Вход не выполнен. Пожалуйста, проверьте введенные данные</value>
+  </data>
+  <data name="FullNameChanged" xml:space="preserve">
+    <value>Полное имя успешно изменено</value>
+  </data>
+  <data name="PhoneNumberChangedSuccess" xml:space="preserve">
+    <value>Номер телефона успешно изменен</value>
+  </data>
+  <data name="PhoneNumberChangedFailed" xml:space="preserve">
+    <value>Старый номер телефона не совпал. Проверьте номер.</value>
+  </data>
+  <data name="PasswordChangedSuccess" xml:space="preserve">
+    <value>Пароль успешно изменен</value>
+  </data>
+  <data name="PasswordChangedFailed" xml:space="preserve">
+    <value>Старый пароль не совпадает. Проверьте пароль.</value>
+  </data>
+  <data name="TransactionHistory" xml:space="preserve">
+    <value>История транзакций</value>
+  </data>
+  <data name="TransactionsNotFound" xml:space="preserve">
+    <value>История транзакций не найдена</value>
+  </data>
+  <data name="AccountSettings" xml:space="preserve">
+    <value>Настройки учетной записи</value>
+  </data>
+  <data name="CardSettings" xml:space="preserve">
+    <value>Настройки карты</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Выйти</value>
+  </data>
+  <data name="ShowProfile" xml:space="preserve">
+    <value>Показать профиль</value>
+  </data>
+  <data name="ChangeFullName" xml:space="preserve">
+    <value>Изменить полное имя</value>
+  </data>
+  <data name="ChangePhoneNumber" xml:space="preserve">
+    <value>Изменить номер телефона</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Изменить пароль</value>
+  </data>
+  <data name="ShowTransactionHistory" xml:space="preserve">
+    <value>Показать историю транзакций</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>ID пользователя</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>Полное имя</value>
+  </data>
+  <data name="PhoneNumber" xml:space="preserve">
+    <value>Номер телефона</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Пароль</value>
+  </data>
+  <data name="AccountCreated" xml:space="preserve">
+    <value>Аккаунт создан</value>
+  </data>
+  <data name="LastLogin" xml:space="preserve">
+    <value>Последний вход</value>
+  </data>
+  <data name="CardsCount" xml:space="preserve">
+    <value>Количество карт</value>
+  </data>
+  <data name="EnterNewFullName" xml:space="preserve">
+    <value>Введите новое полное имя</value>
+  </data>
+  <data name="EnterOldPhoneNumber" xml:space="preserve">
+    <value>Введите старый номер телефона</value>
+  </data>
+  <data name="EnterNewPhoneNumber" xml:space="preserve">
+    <value>Введите новый номер телефона</value>
+  </data>
+  <data name="EnterOldPassword" xml:space="preserve">
+    <value>Введите старый пароль</value>
+  </data>
+  <data name="EnterNewPassword" xml:space="preserve">
+    <value>Yangi parolni kiriting</value>
+  </data>
+
+  <!-- Менеджер банка -->
+  <data name="YourCards" xml:space="preserve">
+    <value>Ваши карты</value>
+  </data>
+  <data name="CardNumber" xml:space="preserve">
+    <value>Номер карты</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>Заблокирован</value>
+  </data>
+  <data name="PinCode" xml:space="preserve">
+    <value>Пин-код</value>
+  </data>
+  <data name="Balance" xml:space="preserve">
+    <value>Баланс</value>
+  </data>
+  <data name="TotalBalance" xml:space="preserve">
+    <value>Общий баланс</value>
+  </data>
+  <data name="YouNotHaveCards" xml:space="preserve">
+    <value>У вас нет карт</value>
+  </data>
+  <data name="CardNotFound" xml:space="preserve">
+    <value>Карта не найдена</value>
+  </data>
+  <data name="BankName" xml:space="preserve">
+    <value>Название банка</value>
+  </data>
+  <data name="BankAddress" xml:space="preserve">
+    <value>Адрес банка</value>
+  </data>
+  <data name="BankPhone" xml:space="preserve">
+    <value>Банковский телефон</value>
+  </data>
+
+  <!-- Менеджер карт -->
+  <data name="CardSettings" xml:space="preserve">
+    <value>Настройки карты</value>
+  </data>
+  <data name="CreatCard" xml:space="preserve">
+    <value>Создать карту</value>
+  </data>
+  <data name="BlockCard" xml:space="preserve">
+    <value>Блокировать карту</value>
+  </data>
+  <data name="UnblockCard">
+    <value>Разблокировать карту</value>
+  </data>
+  <data name="ChangeCardPin" xml:space="preserve">
+    <value>Изменить PIN-код карты</value>
+  </data>
+  <data name="ShowAllCards" xml:space="preserve">
+    <value>Показать все карты</value>
+  </data>
+  <data name="ShowBalance" xml:space="preserve">
+    <value>Показать баланс</value>
+  </data>
+  <data name="ShowAllBalance" xml:space="preserve">
+    <value>Показать весь баланс</value>
+  </data>
+  <data name="Deposit" xml:space="preserve">
+    <value>Депозит</value>
+  </data>
+  <data name="Withdrawal" xml:space="preserve">
+    <value>Снятие</value>
+  </data>
+  <data name="EnteCardNumber" xml:space="preserve">
+    <value>Введите номер карты</value>
+  </data>
+  <data name="EnteCardPin" xml:space="preserve">
+    <value>Введите PIN-код карты</value>
+  </data>
+  <data name="EnteCurrentCardPin" xml:space="preserve">
+    <value>Введите текущий PIN-код карты</value>
+  </data>
+  <data name="InvalidAmount" xml:space="preserve">
+    <value>Ошибка: Неверная сумма</value>
+  </data>
+  <data name="EnterAmount" xml:space="preserve">
+    <value>Введите сумму</value>
+  </data>
+  <data name="CreatingCard" xml:space="preserve">
+    <value>Создание новой карты</value>
+  </data>
+  <data name="EnterPinForNewCard" xml:space="preserve">
+    <value>Введите PIN-код для новой карты или оставьте пустым для случайного PIN-кода</value>
+  </data>
+  <data name="CardCreatedSuccess" xml:space="preserve">
+    <value>Карта создана успешно</value>
+  </data>
+  <data name="CardPin" xml:space="preserve">
+    <value>ПИН-код карты</value>
+  </data>
+  <data name="CardWasNotFound" xml:space="preserve">
+    <value>Карта не найдена</value>
+  </data>
+  <data name="CardBlockedSuccess" xml:space="preserve">
+    <value>Карта успешно заблокирована</value>
+  </data>
+  <data name="CardBlockedFailed" xml:space="preserve">
+    <value>Блокировка карты не удалась. Ошибка</value>
+  </data>
+  <data name="CardUnblockedSuccess" xml:space="preserve">
+    <value>Разблокировка карты прошла успешно</value>
+  </data>
+  <data name="CardUnblockedFailed" xml:space="preserve">
+    <value>Разблокировка карты не удалась. Ошибка</value>
+  </data>
+  <data name="EnterNewCardPin" xml:space="preserve">
+    <value>Введите новый PIN-код карты</value>
+  </data>
+  <data name="DepositSucces" xml:space="preserve">
+    <value>Депозит был успешно завершён</value>
+  </data>
+  <data name="WithdrawSucces" xml:space="preserve">
+    <value>Вывод успешно завершен</value>
+  </data>
+  <data name="WithdrawFailed" xml:space="preserve">
+    <value>Вывод средств не удался: Ошибка</value>
+  </data>
+  <data name="YourCarsIsBlocked" xml:space="preserve">
+    <value>Ваша карта заблокирована</value>
+  </data>
+  <data name="InsufficientFunds" xml:space="preserve">
+    <value>На вашей карте недостаточно средств</value>
+  </data>
+</root>

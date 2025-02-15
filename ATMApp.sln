@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATMApp", "ATMApp\ATMApp.csproj", "{0C9807CC-CA7F-44DB-BDB0-A6B85F9CF11B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C9807CC-CA7F-44DB-BDB0-A6B85F9CF11B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C9807CC-CA7F-44DB-BDB0-A6B85F9CF11B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C9807CC-CA7F-44DB-BDB0-A6B85F9CF11B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C9807CC-CA7F-44DB-BDB0-A6B85F9CF11B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FD875AF5-DBBA-4CAB-8E3D-B777EE5059DF}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- Main -->
+  <data name="WelcomeMessage" xml:space="preserve">
+    <value>Welcome to Bank of Najot Ta'lim</value>
+  </data>
+  <data name="MainMenuRegister" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="MainMenuLogin" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="MainMenuBankInfo" xml:space="preserve">
+    <value>Show bank info</value>
+  </data>
+  <data name="MainMenuChangeLanguage" xml:space="preserve">
+    <value>Change language</value>
+  </data>
+  <data name="MainMenuClearScreen" xml:space="preserve">
+    <value>Clear Screen</value>
+  </data>
+  <data name="MainMenuExit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="InvalidChoice" xml:space="preserve">
+    <value>Invalid choice. Please enter a valid option.</value>
+  </data>
+  <data name="PressAnyKey" xml:space="preserve">
+    <value>Press any key</value>
+  </data>
+  <!-- Additional -->
+  <data name="languageChanged" xml:space="preserve">
+    <value>Language changed successfully</value>
+  </data>
+  <data name="SelectCategory" xml:space="preserve">
+    <value>Select category</value>
+  </data>
+  <data name="ReturnToCategories" xml:space="preserve">
+    <value>Return to categories</value>
+  </data>
+
+  <!-- AccountManager -->
+  <data name="RegisterProcess" xml:space="preserve">
+    <value>Registration process</value>
+  </data>
+  <data name="LoginProcess" xml:space="preserve">
+    <value>Login process</value>
+  </data>
+  <data name="EnterFullName" xml:space="preserve">
+    <value>Enter your full name</value>
+  </data>
+  <data name="EnterPhoneNumber" xml:space="preserve">
+    <value>Enter your phone number</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Enter your password</value>
+  </data>
+  <data name="RegisterSuccess" xml:space="preserve">
+    <value>Registration was successful</value>
+  </data>
+  <data name="LoginSuccess" xml:space="preserve">
+    <value>Login successful</value>
+  </data>
+  <data name="RegisterFailed" xml:space="preserve">
+    <value>Registration failed. Please check the entered data</value>
+  </data>
+  <data name="LoginFailed" xml:space="preserve">
+    <value>Login failed. Please check your details</value>
+  </data>
+  <data name="FullNameChanged" xml:space="preserve">
+    <value>Full name changed successfully</value>
+  </data>
+  <data name="PhoneNumberChangedSuccess" xml:space="preserve">
+    <value>Phone number changed successfully</value>
+  </data>
+  <data name="PhoneNumberChangedFailed" xml:space="preserve">
+    <value>Old phone number did not match. Please check number</value>
+  </data>
+  <data name="PasswordChangedSuccess" xml:space="preserve">
+    <value>Password changed successfully</value>
+  </data>
+  <data name="PasswordChangedFailed" xml:space="preserve">
+    <value>Old password did not match. Please check password</value>
+  </data>
+  <data name="TransactionHistory" xml:space="preserve">
+    <value>Transactions history</value>
+  </data>
+  <data name="TransactionsNotFound" xml:space="preserve">
+    <value>No transaction history found</value>
+  </data>
+  <data name="AccountSettings" xml:space="preserve">
+    <value>Account settings</value>
+  </data>
+  <data name="CardSettings" xml:space="preserve">
+    <value>Card settings</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Logout</value>
+  </data>
+  <data name="ShowProfile" xml:space="preserve">
+    <value>Show profile</value>
+  </data>
+  <data name="ChangeFullName" xml:space="preserve">
+    <value>Change full name</value>
+  </data>
+  <data name="ChangePhoneNumber" xml:space="preserve">
+    <value>Change phone number</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Change password</value>
+  </data>
+  <data name="ShowTransactionHistory" xml:space="preserve">
+    <value>Show transaction history</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>User ID</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>Full name</value>
+  </data>
+  <data name="PhoneNumber" xml:space="preserve">
+    <value>Phone number</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="AccountCreated" xml:space="preserve">
+    <value>Account created</value>
+  </data>
+  <data name="LastLogin" xml:space="preserve">
+    <value>Last login</value>
+  </data>
+  <data name="CardsCount" xml:space="preserve">
+    <value>Count of cards</value>
+  </data>
+  <data name="EnterNewFullName" xml:space="preserve">
+    <value>Enter new fullname</value>
+  </data>
+  <data name="EnterOldPhoneNumber" xml:space="preserve">
+    <value>Enter old phone number</value>
+  </data>
+  <data name="EnterNewPhoneNumber" xml:space="preserve">
+    <value>Enter new phone number</value>
+  </data>
+  <data name="EnterOldPassword" xml:space="preserve">
+    <value>Enter old password</value>
+  </data>
+  <data name="EnterNewPassword" xml:space="preserve">
+    <value>Enter new password</value>
+  </data>
+
+  <!-- BankManager -->
+  <data name="YourCards" xml:space="preserve">
+    <value>Your cards</value>
+  </data>
+  <data name="CardNumber" xml:space="preserve">
+    <value>Card number</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>Is blocked</value>
+  </data>
+  <data name="PinCode" xml:space="preserve">
+    <value>Pin code</value>
+  </data>
+  <data name="Balance" xml:space="preserve">
+    <value>Balance</value>
+  </data>
+  <data name="TotalBalance" xml:space="preserve">
+    <value>Total balance</value>
+  </data>
+  <data name="YouNotHaveCards" xml:space="preserve">
+    <value>You do not have any cards</value>
+  </data>
+  <data name="CardNotFound" xml:space="preserve">
+    <value>Card is not found</value>
+  </data>
+  <data name="BankName" xml:space="preserve">
+    <value>Bank name</value>
+  </data>
+  <data name="BankAddress" xml:space="preserve">
+    <value>Bank address</value>
+  </data>
+  <data name="BankPhone" xml:space="preserve">
+    <value>Bank phone</value>
+  </data>
+
+  <!-- CardManager -->
+  <data name="CardSettings" xml:space="preserve">
+    <value>Card settings</value>
+  </data>
+  <data name="CreatCard" xml:space="preserve">
+    <value>Create a card</value>
+  </data>
+  <data name="BlockCard" xml:space="preserve">
+    <value>Block a card</value>
+  </data>
+  <data name="UnblockCard">
+    <value>Unblock a card</value>
+  </data>
+  <data name="ChangeCardPin" xml:space="preserve">
+    <value>Change card PIN</value>
+  </data>
+  <data name="ShowAllCards" xml:space="preserve">
+    <value>Show all cards</value>
+  </data>
+  <data name="ShowBalance" xml:space="preserve">
+    <value>Show balance</value>
+  </data>
+  <data name="ShowAllBalance" xml:space="preserve">
+    <value>Show all balance</value>
+  </data>
+  <data name="Deposit" xml:space="preserve">
+    <value>Deposit</value>
+  </data>
+  <data name="Withdrawal" xml:space="preserve">
+    <value>Withdrawal</value>
+  </data>
+  <data name="EnteCardNumber" xml:space="preserve">
+    <value>Enter a card number</value>
+  </data>
+  <data name="EnteCardPin" xml:space="preserve">
+    <value>Enter a Card-PIN</value>
+  </data>
+  <data name="EnteCurrentCardPin" xml:space="preserve">
+    <value>Enter a current Card-PIN</value>
+  </data>
+  <data name="InvalidAmount" xml:space="preserve">
+    <value>Error: Invalid amount</value>
+  </data>
+  <data name="EnterAmount" xml:space="preserve">
+    <value>Enter the amount</value>
+  </data>
+  <data name="CreatingCard" xml:space="preserve">
+    <value>Creating a new card</value>
+  </data>
+  <data name="EnterPinForNewCard" xml:space="preserve">
+    <value>Enter the PIN for the new card or empty for a random PIN</value>
+  </data>
+  <data name="CardCreatedSuccess" xml:space="preserve">
+    <value>Card created was successfully</value>
+  </data>
+  <data name="CardPin" xml:space="preserve">
+    <value>Card PIN</value>
+  </data>
+  <data name="CardWasNotFound" xml:space="preserve">
+    <value>Card was not found</value>
+  </data>
+  <data name="CardBlockedSuccess" xml:space="preserve">
+    <value>Card blocking was successfully</value>
+  </data>
+  <data name="CardBlockedFailed" xml:space="preserve">
+    <value>Card blocking was failed. Error</value>
+  </data>
+  <data name="CardUnblockedSuccess" xml:space="preserve">
+    <value>Card unblocking was successfully</value>
+  </data>
+  <data name="CardUnblockedFailed" xml:space="preserve">
+    <value>Card unblocking was failed. Error</value>
+  </data>
+  <data name="EnterNewCardPin" xml:space="preserve">
+    <value>Enter a new Card PIN</value>
+  </data>
+  <data name="DepositSucces" xml:space="preserve">
+    <value>Deposit was successfully finished</value>
+  </data>
+  <data name="WithdrawSucces" xml:space="preserve">
+    <value>Withdrawal was successfully finished</value>
+  </data>
+  <data name="WithdrawFailed" xml:space="preserve">
+    <value>Withdraw was failed: Error</value>
+  </data>
+  <data name="YourCarsIsBlocked" xml:space="preserve">
+    <value>Your card is blocked</value>
+  </data>
+  <data name="InsufficientFunds" xml:space="preserve">
+    <value>There are insufficient funds on your card</value>
+  </data>
+</root>
