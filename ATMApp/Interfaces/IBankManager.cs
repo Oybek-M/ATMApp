@@ -12,7 +12,7 @@ namespace ATMApp.Interfaces
     public interface IBankManager
     {
         void Register();
-        User Login();
+        User? Login();
         void CreateCard(User user);
         void BlockCard(User user, string cardNumber, string pin);
         void UnblockCard(User user, string cardNumber, string pin);

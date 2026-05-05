@@ -1,30 +1,17 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-
 using System;
 
 namespace ATMApp.Models
 {
     public class Card : BaseModel
     {
-        public string Number { get; set; }
-        public string Pin { get; set; }
+        public string Number { get; set; } = string.Empty;
+        public string Pin { get; set; } = string.Empty;
         public double Balance { get; set; }
         public DateTime ExpireAt { get; set; }
-        public bool Blocked { get; set; }
+        public bool Blocked { get; set; } = false;
 
-        // Konstruktor
-        public Card(string number, string pin, double balance, DateTime expireAt)
-        {
-            Number = number;
-            Pin = pin;
-            Balance = balance;
-            ExpireAt = expireAt;
-            Blocked = false; // Karta ochiq holatda: false | yopilsa: true
-        }
+        // Foreign key
+        public int UserId { get; set; }
+        public User? User { get; set; }
     }
 }

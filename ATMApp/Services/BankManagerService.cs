@@ -1,66 +1,66 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
 using System;
 using System.Linq;
-using ATMApp.Interfaces;
-using ATMApp.Models;
 using System.Resources;
+
+using ATMApp.Data;
+using ATMApp.Models;
+using ATMApp.Interfaces;
 
 namespace ATMApp.Services
 {
     public class BankManagerService : IBankManager
     {
-        // Tillarni resurs fayllar orqali ishlatish uchun
         private static ResourceManager rm = new("ATMApp.Resources.Messages", typeof(Program).Assembly);
+        private readonly ATMContext _db;
+        private readonly IAccountManager _accountManager;
+        private readonly ICardManager _cardManager;
 
-        private Bank bank = new Bank
-        (
-            "Najot Ta'lim",
-            "Fergana, Uzbekistan",
-            "+998 90 999 99 99"
-        );
-
-        private IAccountManager accountManager = new AccountManagerService();
-        private ICardManager cardManager = new CardManagerService();
+        public BankManagerService(ATMContext db, IAccountManager accountManager, ICardManager cardManager)
+        {
+            _db = db;
+            _accountManager = accountManager;
+            _cardManager = cardManager;
+        }
 
         public void Register()
         {
-            accountManager.Register();
+            _accountManager.Register();
         }
 
-        public User Login()
+        public User? Login()
         {
-            return accountManager.Login();
+            return _accountManager.Login();
         }
 
         public void CreateCard(User user)
         {
-            cardManager.CreateCard(user);
+            _cardManager.CreateCard(user);
         }
 
         public void BlockCard(User user, string cardNumber, string pin)
         {
-            cardManager.BlockCard(user, cardNumber, pin);
+            _cardManager.BlockCard(user, cardNumber, pin);
         }
 
         public void UnblockCard(User user, string cardNumber, string pin)
         {
-            cardManager.UnblockCard(user, cardNumber, pin);
+            _cardManager.UnblockCard(user, cardNumber, pin);
         }
 
         public void ShowCards(User user)
         {
-            if (user.Cards.Any())
+            // DB dan yangilangan kartalarni olamiz
+            var cards = _db.Cards.Where(c => c.UserId == user.Id).ToList();
+            user.Cards = cards;
+
+            if (cards.Any())
             {
                 int cnt = 1;
                 Console.WriteLine(rm.GetString("YourCards") + ": ");
-                foreach (var card in user.Cards)
+                foreach (var card in cards)
                 {
-                    Console.WriteLine($"{cnt}) {rm.GetString("CardNumber") + ": " + card.Number + ", " + rm.GetString("IsBlocked") + ": " + card.Blocked + ", " + rm.GetString("PinCode") + ": " + card.Pin + ", " + rm.GetString("Balance") + ": " + card.Balance}");
+                    string status = card.Blocked ? "BLOKLANGAN" : "Faol";
+                    Console.WriteLine($"{cnt}) {FormatCardNumber(card.Number)} | {rm.GetString("Balance")}: {card.Balance:N0} UZS | PIN: {card.Pin} | {status} | Muddat: {card.ExpireAt:MM/yy}");
                     cnt++;
                 }
             }
@@ -72,10 +72,12 @@ namespace ATMApp.Services
 
         public void ShowBalance(User user, string cardNumber)
         {
-            var card = user.Cards.FirstOrDefault(c => c.Number == cardNumber);
+            var card = _db.Cards.FirstOrDefault(c => c.UserId == user.Id && c.Number == cardNumber.Replace(" ", ""));
             if (card != null)
             {
-                Console.WriteLine($"{rm.GetString("CardNumber") + ": " + card.Number + ", " + rm.GetString("Balance") + ": " + card.Balance}");
+                Console.WriteLine($"{rm.GetString("CardNumber")}: {FormatCardNumber(card.Number)}");
+                Console.WriteLine($"{rm.GetString("Balance")}: {card.Balance:N0} UZS");
+                Console.WriteLine($"Holat: {(card.Blocked ? "BLOKLANGAN" : "Faol")}");
             }
             else
             {
@@ -85,50 +87,80 @@ namespace ATMApp.Services
 
         public void ShowAllBalance(User user)
         {
-            double totalBalance = user.Cards.Sum(c => c.Balance);
-            Console.WriteLine($"{rm.GetString("TotalBalance")}: {totalBalance}");
+            var cards = _db.Cards.Where(c => c.UserId == user.Id).ToList();
+            double totalBalance = cards.Sum(c => c.Balance);
+            Console.WriteLine($"{rm.GetString("TotalBalance")}: {totalBalance:N0} UZS");
+            Console.WriteLine($"Kartalar soni: {cards.Count}");
         }
 
         public void ShowBankInfo()
         {
-            Console.WriteLine($"{rm.GetString("BankName") + ": " + bank.Name}");
-            Console.WriteLine($"{rm.GetString("BankAddress") + ": " + bank.Address}");
-            Console.WriteLine($"{rm.GetString("BankPhone") + ": " + bank.Contact}");
+            // Bank ma'lumotlarini DB dan olamiz yoki standart ko'rsatamiz
+            var bank = _db.Banks.FirstOrDefault();
+            if (bank != null)
+            {
+                Console.WriteLine($"{rm.GetString("BankName")}: {bank.Name}");
+                Console.WriteLine($"{rm.GetString("BankAddress")}: {bank.Address}");
+                Console.WriteLine($"{rm.GetString("BankPhone")}: {bank.Contact}");
+            }
+            else
+            {
+                Console.WriteLine($"{rm.GetString("BankName")}: Najot Ta'lim Bank");
+                Console.WriteLine($"{rm.GetString("BankAddress")}: Fergana, Uzbekistan");
+                Console.WriteLine($"{rm.GetString("BankPhone")}: +998 90 999 99 99");
+            }
         }
-
 
         public void Deposit(User user, string cardNumber, double amount)
         {
-            cardManager.Deposit(user, cardNumber, amount);
-            // Transaction record for card deposit
-            user.TransactionHistories.Add(new TransactionHistory
+            bool success = _cardManager.Deposit(user, cardNumber, amount);
+            if (!success) return;
+
+            var transaction = new TransactionHistory
             {
                 TransactionDate = DateTime.Now,
                 TransactionType = "Deposit",
                 Amount = amount,
                 Method = "Card",
-                Description = $"Deposited to card {cardNumber}"
-            });
+                Description = $"Karta {FormatCardNumber(cardNumber.Replace(" ", ""))} ga kirim",
+                UserId = user.Id,
+                CreatedAt = DateTime.Now
+            };
+            _db.TransactionHistories.Add(transaction);
+            _db.SaveChanges();
+            user.TransactionHistories.Add(transaction);
         }
 
         public void Withdraw(User user, string cardNumber, string pin, double amount)
         {
-            cardManager.Withdraw(user, cardNumber, pin, amount);
-            // Transaction record for card withdrawal
-            user.TransactionHistories.Add(new TransactionHistory
+            bool success = _cardManager.Withdraw(user, cardNumber, pin, amount);
+            if (!success) return;
+
+            var transaction = new TransactionHistory
             {
                 TransactionDate = DateTime.Now,
                 TransactionType = "Withdraw",
                 Amount = amount,
                 Method = "Card",
-                Description = $"Withdrawn from card {cardNumber}"
-            });
+                Description = $"Karta {FormatCardNumber(cardNumber.Replace(" ", ""))} dan chiqim",
+                UserId = user.Id,
+                CreatedAt = DateTime.Now
+            };
+            _db.TransactionHistories.Add(transaction);
+            _db.SaveChanges();
+            user.TransactionHistories.Add(transaction);
         }
 
         public void ShowCash(User user)
         {
-            throw new NotImplementedException();
+            Console.WriteLine("Bu funksiya hali amalga oshirilmagan.");
+        }
+
+        private string FormatCardNumber(string number)
+        {
+            if (number.Length == 16)
+                return $"{number[..4]} {number[4..8]} {number[8..12]} {number[12..]}";
+            return number;
         }
     }
 }
-
